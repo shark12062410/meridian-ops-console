@@ -1,5 +1,15 @@
 import type { ServiceLevel, ShipmentEventKind, ShipmentStatus } from './types'
 
+/** The event a status change writes to the shipment timeline. */
+export const STATUS_EVENT_KIND: Record<ShipmentStatus, ShipmentEventKind> = {
+  draft: 'note',
+  booked: 'booked',
+  in_transit: 'picked_up',
+  held: 'held',
+  delivered: 'delivered',
+  cancelled: 'cancelled',
+}
+
 export const STATUS_LABELS: Record<ShipmentStatus, string> = {
   draft: 'Draft',
   booked: 'Booked',
