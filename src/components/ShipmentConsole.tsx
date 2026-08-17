@@ -215,7 +215,7 @@ export function ShipmentConsole({
               onClick={handleReset}
               disabled={!hasActiveFilters}
             >
-              Reset filters
+              Clear all filters
             </button>
           }
         />
