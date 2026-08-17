@@ -1,0 +1,152 @@
+.table-wrap {
+  overflow-x: auto;
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.table {
+  width: 100%;
+  min-width: 980px;
+  border-collapse: collapse;
+}
+
+.table[aria-busy='true'] tbody {
+  opacity: 0.55;
+}
+
+.table__head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--surface-sunken);
+  border-bottom: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+.table__head--select,
+.table__cell--select {
+  width: 40px;
+  padding-left: var(--space-4);
+}
+
+.table__head--numeric {
+  text-align: right;
+}
+
+.table__sort {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: 100%;
+  padding: var(--space-3) var(--space-3);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.table__head--numeric .table__sort {
+  justify-content: flex-end;
+}
+
+.table__sort:hover {
+  color: var(--text-primary);
+  background: var(--surface-hover);
+}
+
+.table__sort--active {
+  color: var(--accent-text);
+}
+
+.table__sort-indicator {
+  font-size: 9px;
+  opacity: 0.7;
+}
+
+.table__row {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.table__row:hover {
+  background: var(--surface-hover);
+}
+
+.table__row--selected {
+  background: var(--surface-selected);
+}
+
+.table__row--active {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+/* Overdue rows get a red edge, but the row also carries a "Late" flag in text
+   so the cue is never colour-only. */
+.table__row--late .table__cell:first-child {
+  box-shadow: inset 3px 0 0 var(--danger);
+}
+
+.table__cell {
+  padding: var(--space-3);
+  vertical-align: middle;
+}
+
+.table__cell--numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.table__cell--route {
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.table__cell--muted {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.table__checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.table__reference {
+  padding: 0;
+  margin-right: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.table__reference:hover {
+  color: var(--accent-hover);
+}
+
+.table__primary {
+  display: block;
+}
+
+.table__secondary {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted);
+}
