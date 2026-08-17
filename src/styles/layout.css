@@ -1,0 +1,143 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  height: var(--header-height);
+  padding: 0 var(--space-5);
+  background: var(--surface-raised);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.app-header__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.app-header__mark {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  font-size: 16px;
+  color: var(--text-inverted);
+  background: var(--accent);
+  border-radius: var(--radius-md);
+}
+
+.app-header__title {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.app-header__subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.app-header__hint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.app-header__hint kbd {
+  padding: 1px 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  background: var(--surface-sunken);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--space-5);
+}
+
+.console {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.console__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.console__result-count {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.console__loading {
+  padding: var(--space-7);
+  text-align: center;
+  color: var(--text-muted);
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+/* --------------------------------------------------------- error boundary */
+
+.error-boundary {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+  padding: var(--space-5);
+  background: var(--danger-soft);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-lg);
+}
+
+.error-boundary__title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.error-boundary__message {
+  max-width: 60ch;
+  color: var(--text-secondary);
+}
+
+.error-boundary__detail {
+  width: 100%;
+  margin: 0;
+  padding: var(--space-3);
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  background: var(--surface-raised);
+  border-radius: var(--radius-md);
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    padding: 0 var(--space-4);
+  }
+
+  .app-header__hint {
+    display: none;
+  }
+
+  .app-main {
+    padding: var(--space-4) var(--space-3);
+  }
+}
