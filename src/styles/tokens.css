@@ -1,0 +1,131 @@
+/*
+ * Design tokens.
+ *
+ * Light is the default palette; the dark palette only redefines the same custom
+ * properties, so no component ever needs a media query of its own.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces */
+  --surface-page: #f4f5f8;
+  --surface-raised: #ffffff;
+  --surface-sunken: #eceef3;
+  --surface-hover: #e7eaf1;
+  --surface-selected: #e2e9fb;
+  --surface-overlay: rgb(23 27 38 / 0.45);
+
+  /* Text */
+  --text-primary: #171b26;
+  --text-secondary: #4d5468;
+  --text-muted: #6b7285;
+  --text-inverted: #ffffff;
+
+  /* Lines */
+  --border-subtle: #dcdfe8;
+  --border-strong: #b9bece;
+
+  /* Accent */
+  --accent: #3550c9;
+  --accent-hover: #2b41a6;
+  --accent-soft: #dfe5fb;
+  --accent-text: #24357f;
+
+  /* Status */
+  --status-draft-bg: #e8eaf0;
+  --status-draft-fg: #464c5e;
+  --status-booked-bg: #dfe8fb;
+  --status-booked-fg: #23417d;
+  --status-transit-bg: #d9edf6;
+  --status-transit-fg: #14536b;
+  --status-held-bg: #fcecd6;
+  --status-held-fg: #7a4b0c;
+  --status-delivered-bg: #d9f0e1;
+  --status-delivered-fg: #14572f;
+  --status-cancelled-bg: #f8dedd;
+  --status-cancelled-fg: #7c2523;
+
+  /* Feedback */
+  --danger: #ad2b28;
+  --danger-soft: #f8dedd;
+  --warning: #8a5a10;
+  --warning-soft: #fcecd6;
+  --success: #1a6338;
+  --success-soft: #d9f0e1;
+
+  --focus-ring: #1b45d4;
+
+  /* Shape and depth */
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 2px rgb(19 23 33 / 0.08);
+  --shadow-md: 0 6px 18px rgb(19 23 33 / 0.12);
+  --shadow-lg: 0 18px 44px rgb(19 23 33 / 0.22);
+
+  /* Rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --header-height: 56px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-page: #14171f;
+    --surface-raised: #1c2029;
+    --surface-sunken: #10131a;
+    --surface-hover: #262b36;
+    --surface-selected: #26304d;
+    --surface-overlay: rgb(6 8 12 / 0.62);
+
+    --text-primary: #eef0f5;
+    --text-secondary: #b3b9c8;
+    --text-muted: #8d94a5;
+    --text-inverted: #10131a;
+
+    --border-subtle: #2c313d;
+    --border-strong: #434a5a;
+
+    --accent: #8ea4ff;
+    --accent-hover: #a8b9ff;
+    --accent-soft: #232c4a;
+    --accent-text: #c3cdff;
+
+    --status-draft-bg: #262a35;
+    --status-draft-fg: #c3c8d6;
+    --status-booked-bg: #1f2a47;
+    --status-booked-fg: #b3c6f5;
+    --status-transit-bg: #123544;
+    --status-transit-fg: #9bd6ea;
+    --status-held-bg: #3b2c15;
+    --status-held-fg: #edc287;
+    --status-delivered-bg: #14331f;
+    --status-delivered-fg: #97d9ae;
+    --status-cancelled-bg: #3a1c1c;
+    --status-cancelled-fg: #f0a9a5;
+
+    --danger: #f18d89;
+    --danger-soft: #3a1c1c;
+    --warning: #edc287;
+    --warning-soft: #3b2c15;
+    --success: #8bd3a7;
+    --success-soft: #14331f;
+
+    --focus-ring: #9db2ff;
+
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-md: 0 6px 18px rgb(0 0 0 / 0.45);
+    --shadow-lg: 0 18px 44px rgb(0 0 0 / 0.6);
+  }
+}
