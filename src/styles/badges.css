@@ -1,0 +1,90 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px var(--space-2);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 999px;
+  background: var(--status-draft-bg);
+  color: var(--status-draft-fg);
+}
+
+.badge__glyph {
+  font-size: 11px;
+  line-height: 1;
+}
+
+.badge--draft {
+  background: var(--status-draft-bg);
+  color: var(--status-draft-fg);
+}
+
+.badge--booked {
+  background: var(--status-booked-bg);
+  color: var(--status-booked-fg);
+}
+
+.badge--in_transit {
+  background: var(--status-transit-bg);
+  color: var(--status-transit-fg);
+}
+
+.badge--held {
+  background: var(--status-held-bg);
+  color: var(--status-held-fg);
+}
+
+.badge--delivered {
+  background: var(--status-delivered-bg);
+  color: var(--status-delivered-fg);
+}
+
+.badge--cancelled {
+  background: var(--status-cancelled-bg);
+  color: var(--status-cancelled-fg);
+}
+
+.service-tag {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.service-tag--expedited {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.service-tag--critical {
+  font-weight: 700;
+  color: var(--danger);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.late-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 1px var(--space-2);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--danger);
+  background: var(--danger-soft);
+  border-radius: var(--radius-sm);
+}
+
+.late-flag__glyph {
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 13px;
+  font-size: 10px;
+  color: var(--surface-raised);
+  background: var(--danger);
+  border-radius: 50%;
+}
