@@ -37,17 +37,17 @@ function sleep(ms: number, signal?: AbortSignal): Promise<void> {
       return
     }
 
-    let timer: ReturnType<typeof setTimeout>
+    // `onAbort` is referenced from the timer callback, which cannot run before
+    // the declaration below is reached.
+    const timer = setTimeout(() => {
+      signal?.removeEventListener('abort', onAbort)
+      resolve()
+    }, ms)
 
     const onAbort = () => {
       clearTimeout(timer)
       reject(abortError())
     }
-
-    timer = setTimeout(() => {
-      signal?.removeEventListener('abort', onAbort)
-      resolve()
-    }, ms)
 
     signal?.addEventListener('abort', onAbort, { once: true })
   })
